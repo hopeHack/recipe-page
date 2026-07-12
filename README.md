@@ -26,8 +26,9 @@ This is the Recipe Page challenge for Frontend Mentor.
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Add solution URL here](https://github.com/hopeHack/recipe-page)
+- Live Site URL:
+  [Add live site URL here](https://soft-moxie-b569e1.netlify.app/)
 
 ## My process
 
