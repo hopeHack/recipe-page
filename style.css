@@ -6,6 +6,8 @@
   margin: 0;
 }
 
+/* REMEMBER TO TAKE THIS OUT AS YOU STILL NEED TO FIX WHAT YOU DID WITH CLAUDE! */
+
 :root {
   --rose-800: #7a284e;
   --rose-50: #fff7fb;
@@ -26,27 +28,28 @@
 
 @font-face {
   font-family: 'Young Serif';
-  src: url('assets/fonts/young-serif/YoungSerif-Regular.ttf') format('ttf');
+  src: url('assets/fonts/young-serif/YoungSerif-Regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
 }
 
 @font-face {
   font-family: 'Outfit';
-  src: url('assets/fonts/outfit/Outfit-VariableFont_wght.ttf') format('ttf');
+  src: url('assets/fonts/outfit/Outfit-VariableFont_wght.ttf')
+    format('truetype');
   font-weight: 400 600 700;
   font-style: normal;
 }
 
 body {
   background-color: var(--stone-100);
-  padding: 128px var(--space-500);
+  padding: 89px 48px;
 }
 
 main {
   width: 100%;
   max-width: 736px;
-  padding: 40px;
+  padding: var(--space-300);
   margin: 40px auto;
   background-color: #fff;
   border-radius: 24px;
@@ -71,9 +74,9 @@ p {
 /* HEADER */
 header img {
   width: 100%;
-  padding: var(--space-500) 0;
   object-fit: cover;
   border-radius: 12px;
+  padding-bottom: var(--space-300);
 }
 
 header p {
@@ -81,11 +84,16 @@ header p {
   padding: var(--space-lg);
 }
 
+.content {
+  padding: 40px;
+}
+
 /* PREP TIME */
 .prep-time {
   background-color: var(--rose-50);
   color: var(--brown-800);
-  padding: var(--space-400) var(--space-300);
+  width: 100%;
+  padding: var(--space-200);
   border-radius: 12px;
 }
 
